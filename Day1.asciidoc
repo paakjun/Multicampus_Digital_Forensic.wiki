@@ -32,5 +32,7 @@ MFT 추출 & 업로드 : 신서래, 황규희
 
 문서 작성 : 박준영, 황규희
 
-# 7. Flow Chart
+# 7. 설계도
+
+<https://ifh.cc/g/4FLYN8.jpg>
 
